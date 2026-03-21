@@ -38,5 +38,3 @@ public class ReportDTO {
         this.reason = reason;
     }
 }
-
-·
